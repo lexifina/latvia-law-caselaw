@@ -1,0 +1,1 @@
+Built by Lexifina's lvcaselaw scripts: fetch.py reads the Tiesu administrācija dataset “Anonimizētie nolēmumi” (data.gov.lv) and each higher-court decision PDF it lists; fetch_cc.py reads the Satversmes tiesa case pages and decisions; build.py writes one file and one commit per decision in date order and leaves out protected cases.

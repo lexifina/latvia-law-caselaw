@@ -1,0 +1,7 @@
+# Latvia law: court decisions
+
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Latvia's case law, which global-law reads at `latvia/national/caselaw/`.
+
+Decisions of Latvia's higher courts: the Satversmes tiesa (Constitutional Court), the Augstākā tiesa (Supreme Court: Senāts and the former Tiesu palāta) and the appellate courts (apgabaltiesas and the Administratīvā apgabaltiesa). Supreme and appellate decisions come from the Tiesu administrācija open dataset “Anonimizētie nolēmumi” (data.gov.lv), with the text of each anonymised decision PDF; Constitutional Court decisions from satversmestiesa.lv. One file and one commit per decision, dated the day it was given: first the Constitutional and Supreme Court decisions in date order, then the appellate decisions in date order. Protected cases (minors, family, sexual offences, health, asylum) are left out, as are scanned decisions without a text layer. Layout: `<court>/<year>/<case-number>.md`, each with YAML front matter (court, date, number, url, source, and ECLI where given).
+
+Currently: 60,266 decisions (Augstākās tiesas Senāts: 20,333, Administratīvā apgabaltiesa: 17,211, Rīgas apgabaltiesa: 11,881, Zemgales apgabaltiesa: 2,639, 5 more courts), 91.7% of the 65,738 higher-court decisions the courts publish (Augstākā tiesa 22,320, appellate courts 42,826, Satversmes tiesa 592); 5,472 held back (protected or no text).

@@ -1,0 +1,11 @@
+{
+  "path": "latvia/national/caselaw",
+  "name": "Latvia: case law",
+  "language": "lv",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "lv/national/caselaw",
+  "coverage": "60,266 decisions of the Satversmes tiesa, the Augstākā tiesa and the appellate courts, one file and one commit each, dated the day given",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

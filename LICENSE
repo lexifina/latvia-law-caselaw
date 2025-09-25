@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the Latvian courts, taken from the source named in each file and commit (`Source:`):
+- Augstākā tiesa and appellate courts: Tiesu administrācija open dataset “Anonimizētie nolēmumi” (https://data.gov.lv/dati/lv/dataset/anonimizetie-nolemumi), published under CC0 1.0; decision files from gateway.elieta.lv as anonymised by the courts.
+- Satversmes tiesa: https://www.satversmestiesa.lv, the Court's own case pages.
+Court decisions are not protected by copyright in Latvia (Autortiesību likums, 6. pants: normatīvie akti, administratīvie akti un tiesu nolēmumi).
+
+Lexifina publishes them unchanged, for free public access, with the source named, and leaves out protected matters (see README).
